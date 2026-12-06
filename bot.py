@@ -287,7 +287,7 @@ async def send_quota_message(message, user, context: ContextTypes.DEFAULT_TYPE):
 def parse_number(text: str):
     """
     Extract a phone number from arbitrary text.
-    Accepts: 9729535354, +91 97295 35354, +91-97295-35354, 09729535354, 919729535354, etc.
+    Accepts: 9729535365, +91 97295 35365, +91-97295-35365, 09729535365, 919729535365, etc.
     Returns digits-only 10-15 length string, or None.
     """
     if not text:
@@ -409,10 +409,10 @@ async def lookup_cb(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await q.message.reply_text(
         "📱 <b>Number Lookup</b>\n\n"
         "Ab bas phone number bhejo — format kuch bhi ho chalega:\n"
-        "• <code>9729535354</code>\n"
+        "• <code>9729535365</code>\n"
         "• <code>+91 97295 35354</code>\n"
         "• <code>+91-97295-35354</code>\n"
-        "• <code>09729535354</code>\n\n"
+        "• <code>09729535365</code>\n\n"
         f"🌐 {WEBSITE_URL}",
         parse_mode=ParseMode.HTML,
         disable_web_page_preview=True,
@@ -441,7 +441,7 @@ async def handle_text(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await update.message.reply_text(
             "👋 Mujhe ek phone number bhejo lookup karne ke liye.\n\n"
             "Examples:\n"
-            "• <code>9729535354</code>\n"
+            "• <code>9729535365</code>\n"
             "• <code>+91 97295 35354</code>\n\n"
             f"🌐 {WEBSITE_URL}",
             reply_markup=main_keyboard(),
